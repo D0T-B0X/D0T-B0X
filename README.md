@@ -5,11 +5,11 @@
 
 - 🔭 I’m currently working on [GPU Accelerated 3D particle based fluid simulator](https://github.com/D0T-B0X/FluX.git)
 
-- 🌱 I’m currently learning **C++, C, Arm Assembly, Flutter, Rust**
+- 🌱 I’m currently learning **C++, C, Arm Assembly, Rust**
 
-- 💬 Ask me about **C, Python, Flutter**
+- 💬 Ask me about **C, C++, Rust**
 
-- 📫 How to reach me **asrivastava0506@gmail.com**
+- 📫 How to reach me **ansrivastava.an@gmail.com**
 
 - ⚡ Fun fact **I'm a sci-fi nerd, so hmu**
 
